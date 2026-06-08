@@ -2,6 +2,15 @@
   "name": "@nirholas/free-crypto-news-mcp",
   "version": "1.0.0",
   "description": "MCP server for free crypto news - use with Claude Desktop or ChatGPT Developer Mode",
+  "homepage": "https://github.com/nirholas/crypto-vision/tree/main/apps/news/mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/crypto-vision.git",
+    "directory": "apps/news/mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/crypto-vision/issues"
+  },
   "main": "index.js",
   "type": "module",
   "bin": {
@@ -13,7 +22,15 @@
     "start:stdio": "node index.js",
     "dev": "node http-server.js"
   },
-  "keywords": ["mcp", "crypto", "news", "claude", "chatgpt", "ai", "developer-mode"],
+  "keywords": [
+    "mcp",
+    "crypto",
+    "news",
+    "claude",
+    "chatgpt",
+    "ai",
+    "developer-mode"
+  ],
   "author": "nirholas",
   "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
